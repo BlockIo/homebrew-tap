@@ -1,25 +1,25 @@
 class Dogechain < Formula
   desc "Command-line interface for Dogechain.com"
   homepage "https://dogechain.com"
-  version "0.8.1"
+  version "0.8.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.1/dogechain-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2f918d633ef7d895c027d25ba192fd9280d1e92dcbc944403be9fbe6a041109b"
+      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.2/dogechain-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "91f6e1f67b84bfaf7818bfdf9c42f5e0c7cfb1511a4cb82482cbd0a9a029a2a8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.1/dogechain-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "7122405898147cda6a33c4f2f77124c247bd90b256f07176bd55e7fafa01bfb3"
+      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.2/dogechain-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "54fcde24752bb24414b35b6c77597c103b25bc30cc93fc9a72296b6ae19e6b27"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.1/dogechain-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1fe76678c37a2c2510a91398f5a63afa525c9022a5447271c6a8a011acb78ab1"
+      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.2/dogechain-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0c9b0a290db19920b4aa445fea4b79c15fd332e258ade3a7fcd9f4f5895a816c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.1/dogechain-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5cee553feed4031dfa316869df43e0c846d3249b4f60cdf79d5f68a7a3427c7a"
+      url "https://github.com/BlockIo/dogechain-cli/releases/download/v0.8.2/dogechain-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "6729b68c5aebadd0f00a4f59c64bab0c42d4df26295e07fa4514b01e10244f44"
     end
   end
   license "MIT"
