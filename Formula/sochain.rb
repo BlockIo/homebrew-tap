@@ -1,25 +1,25 @@
 class Sochain < Formula
   desc "Command-line interface for SoChain: Bitcoin, Litecoin, Dogecoin and Zcash blockchain data"
   homepage "https://sochain.com"
-  version "0.1.4"
+  version "0.1.6"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.4/sochain-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "771b33a0bf9ceac96f7c8f2ed21f5402d303d6704e6a2b56d51fe24da4a523f8"
+      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.6/sochain-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "806e4a6f9b0de3e602996a0c200bcf85ed39b0fcf293e4b3d8d401949bc05f57"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.4/sochain-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "f52cac3b695a3d37a11a70b02da4e6e84bdc82f9938b91a4dc98e5cab57e1fd4"
+      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.6/sochain-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "f2166b0aae1da18fb6ccd147403e10154ee2d7239e9bffadc2212eb1f8940462"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.4/sochain-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "f89263976c522c26959134916409cb9f29fd5ffc73667b795a736d5bf99ddb68"
+      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.6/sochain-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "21a56b31ce27d1a6ab9a1d28e130115e01d5c008c189d27fad5a2fd0da76b160"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.4/sochain-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "beb816f6541bf6794ce78a69d7a9094740a88e95eda4f87f92ea66de2954330a"
+      url "https://github.com/BlockIo/sochain-cli/releases/download/v0.1.6/sochain-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a21bc2d7e63ceb011108a5d9438e61dc030dbbce57347fc599cc31ff32f0b350"
     end
   end
   license "MIT"
